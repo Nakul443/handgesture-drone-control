@@ -1,0 +1,1 @@
+"""MLP gesture classifier definition."""
