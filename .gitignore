@@ -1,0 +1,39 @@
+# Virtual environments
+.venv/
+.venv-win/
+venv/
+env/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Captured frames, recordings, and datasets
+palm_frames/
+data/*.csv
+*.mp4
+*.avi
+*.mov
+
+# Model binaries (MediaPipe .task & trained PyTorch weights)
+models/*.task
+models/*.pt
+models/*.pth
+models/*.onnx
+
+# Environment variables
+.env
+.env.*
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
